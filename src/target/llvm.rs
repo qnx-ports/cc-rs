@@ -90,7 +90,8 @@ impl TargetInfo<'_> {
             "visionos" => "xros",
             "uefi" => "windows",
             "solid_asp3" | "horizon" | "teeos" | "nuttx" | "espidf" => "none",
-            "qnx" | "nto" => "unknown", // LLVM doesn't know about QNX
+            "nto" => "unknown", // LLVM doesn't know about QNX
+            "qnx" => "qnx",
             "trusty" => "unknown",      // FIXME
             os => os,
         };
